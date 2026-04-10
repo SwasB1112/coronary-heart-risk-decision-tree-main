@@ -1,0 +1,11 @@
+path,risk_probability,support,positive,negative
+cp <= 3.5 AND age <= 46.5 AND composite_risk_score <= 1.5 AND cp <= 1.5,0.5,2,1,0
+cp > 3.5 AND oldpeak <= 0.7 AND cholesterol <= 271.5 AND oldpeak <= 0.3 AND composite_risk_score > 1.5,0.333,3,1,0
+cp <= 3.5 AND age > 46.5 AND systolic_bp <= 144.25 AND oldpeak > 1.95,0.109,8,0,0
+cp > 3.5 AND oldpeak > 0.7 AND exang > 0.5 AND systolic_bp <= 113.5,0.086,9,0,0
+cp > 3.5 AND oldpeak <= 0.7 AND cholesterol > 271.5,0.074,11,0,0
+cp > 3.5 AND oldpeak > 0.7 AND exang <= 0.5 AND heart_rate <= 170.5 AND systolic_bp > 113.0,0.037,22,0,0
+cp <= 3.5 AND age <= 46.5 AND composite_risk_score > 1.5 AND smoker <= 0.5 AND heart_rate <= 68.5,0.025,9,0,0
+cp > 3.5 AND oldpeak > 0.7 AND exang > 0.5 AND systolic_bp > 113.5,0.024,41,1,0
+cp > 3.5 AND oldpeak <= 0.7 AND cholesterol <= 271.5 AND oldpeak <= 0.3 AND composite_risk_score <= 1.5,0.022,18,0,0
+cp <= 3.5 AND age > 46.5 AND systolic_bp > 144.25 AND sex <= 0.5 AND systolic_bp > 194.5,0.015,37,0,0

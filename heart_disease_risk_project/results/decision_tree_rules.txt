@@ -1,0 +1,67 @@
+|--- cp <= 3.50
+|   |--- age <= 46.50
+|   |   |--- composite_risk_score <= 1.50
+|   |   |   |--- cp <= 1.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- cp >  1.50
+|   |   |   |   |--- heart_rate <= 80.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- heart_rate >  80.50
+|   |   |   |   |   |--- class: 0
+|   |   |--- composite_risk_score >  1.50
+|   |   |   |--- smoker <= 0.50
+|   |   |   |   |--- heart_rate <= 68.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- heart_rate >  68.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- smoker >  0.50
+|   |   |   |   |--- BMI <= 21.16
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- BMI >  21.16
+|   |   |   |   |   |--- class: 0
+|   |--- age >  46.50
+|   |   |--- systolic_bp <= 144.25
+|   |   |   |--- oldpeak <= 1.95
+|   |   |   |   |--- composite_risk_score <= 1.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- composite_risk_score >  1.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- oldpeak >  1.95
+|   |   |   |   |--- class: 1
+|   |   |--- systolic_bp >  144.25
+|   |   |   |--- sex <= 0.50
+|   |   |   |   |--- systolic_bp <= 194.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- systolic_bp >  194.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- sex >  0.50
+|   |   |   |   |--- systolic_bp <= 158.75
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- systolic_bp >  158.75
+|   |   |   |   |   |--- class: 1
+|--- cp >  3.50
+|   |--- oldpeak <= 0.70
+|   |   |--- cholesterol <= 271.50
+|   |   |   |--- oldpeak <= 0.30
+|   |   |   |   |--- composite_risk_score <= 1.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- composite_risk_score >  1.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- oldpeak >  0.30
+|   |   |   |   |--- class: 0
+|   |   |--- cholesterol >  271.50
+|   |   |   |--- class: 1
+|   |--- oldpeak >  0.70
+|   |   |--- exang <= 0.50
+|   |   |   |--- heart_rate <= 170.50
+|   |   |   |   |--- systolic_bp <= 113.00
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- systolic_bp >  113.00
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- heart_rate >  170.50
+|   |   |   |   |--- class: 0
+|   |   |--- exang >  0.50
+|   |   |   |--- systolic_bp <= 113.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- systolic_bp >  113.50
+|   |   |   |   |--- class: 1
